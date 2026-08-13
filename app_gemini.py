@@ -11,7 +11,7 @@ clave_api = os.getenv("GEMINI_API_KEY")
 client = genai.Client(api_key=clave_api)
 
 def ejecutar_consulta():
-    print("🚀 Conectando con el motor de Gemini ...")
+    print("🚀 Conectando con el motor de Gemini ....")
 
     try:
     # 3. Llamada directa al servicio de modelos
